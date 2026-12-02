@@ -1,6 +1,5 @@
 # Siap CPNS 2027
-- [ ] Build dashboard and shared navigation.
-- [ ] Build materials, question bank, practice, CAT, tryouts, and results.
-- [ ] Build flashcards, review, bookmarks, profile, statistics, settings, and backup.
-- [ ] Verify practice completion, persistence, and mobile layout.
-- [ ] Assess Android packaging and report remaining limitations.
+- [x] Build dashboard, shared navigation, study pages, practice, CAT, tryouts, results, profile, and local progress tools.
+- [x] Verify practice completion, local persistence, tests, and mobile layouts.
+- [ ] Expand the question bank toward the original 2,300-question target (currently 340 questions).
+- [ ] Prepare the Capacitor Android project for Android Studio import.
